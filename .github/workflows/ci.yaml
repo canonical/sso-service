@@ -63,7 +63,7 @@ jobs:
     permissions:
       packages: write
       contents: write
-    if: ${{ github.ref_type == 'tag' }}
+    if: ${{ !cancelled() && github.ref_type == 'tag' && needs.gh-publish-candidate.result == 'success' && needs.scan.result == 'success' }}
     needs: [ gh-publish-candidate, scan ]
     uses: canonical/identity-team/.github/workflows/_rock-promote.yaml@757289bb4cb3ca639bbc49945b07749a6432c4a0 # v1.20.1
     with:
