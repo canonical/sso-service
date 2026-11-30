@@ -123,17 +123,19 @@ charm's actions. Each command calls a running service on its gRPC listener and p
 response as JSON:
 
 ```shell
-sso-service connection list [tenant-id]          # every tenant's when no tenant is given
+sso-service connection list [tenant-id] [--page-size <n>] [--page-token <token>]   # every tenant's when no tenant is given
 sso-service connection get <tenant-id> <connection-id>
-sso-service connection create <tenant-id> --label <label> --issuer <url> --client-id <id>
-sso-service connection update <tenant-id> <connection-id> [--label <label>]
+sso-service connection create <tenant-id> --label <label> --issuer <url> --client-id <id> [--client-secret <secret>]
+sso-service connection update <tenant-id> <connection-id> [--label <label>] [--client-secret <secret>]
 sso-service connection delete <connection-id>
 sso-service connection test <tenant-id> <connection-id>   # prints the URL to open in a browser
 sso-service policy get <tenant-id>
-sso-service policy set <tenant-id> --enforcement optional|required [--binding <connection-id>[:inactive]]... [--auto-join]
+sso-service policy set <tenant-id> --enforcement optional|required [--binding <connection-id>[:inactive]]... [--auto-join]   # replaces the whole policy
 sso-service domains get <tenant-id>
-sso-service domains set <tenant-id> [domain...]
+sso-service domains set <tenant-id> [domain...]   # replaces every domain; none given removes them all
 ```
+
+`policy set` removes the bindings that are not given, and turns auto-join off without `--auto-join`.
 
 `--grpc-endpoint` (default `localhost:50051`) is the service's address and `--token` the caller's
 access token (see [Authentication](#authentication)). `connection create` and `connection update`

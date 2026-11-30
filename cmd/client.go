@@ -33,15 +33,15 @@ func adminClients() (func() error, v0.SSOTenantAdminServiceClient, v0.SSOPlatfor
 }
 
 func authenticatedContext(ctx context.Context) context.Context {
-	token := strings.TrimSpace(authToken)
-	if scheme, rest, ok := strings.Cut(token, " "); ok && strings.EqualFold(scheme, "Bearer") {
-		token = strings.TrimSpace(rest)
+	token := strings.Fields(authToken)
+	if len(token) > 0 && strings.EqualFold(token[0], "Bearer") {
+		token = token[1:]
 	}
-	if token == "" {
+	if len(token) == 0 {
 		return ctx
 	}
 
-	return metadata.NewOutgoingContext(ctx, metadata.Pairs("authorization", "Bearer "+token))
+	return metadata.NewOutgoingContext(ctx, metadata.Pairs("authorization", "Bearer "+strings.Join(token, " ")))
 }
 
 // printMessage writes a response as JSON, the form the API's HTTP gateway answers in.

@@ -107,7 +107,7 @@ var createConnectionCmd = &cobra.Command{
 			Label:        connectionLabel,
 			Issuer:       connectionIssuer,
 			ClientId:     connectionClientID,
-			ClientSecret: clientSecret(),
+			ClientSecret: clientSecret(cmd),
 		})
 		if err != nil {
 			return fmt.Errorf("failed to create connection: %w", err)
@@ -124,7 +124,7 @@ var updateConnectionCmd = &cobra.Command{
 		"from --client-secret or, when the flag is not set, from the " + clientSecretEnv + " environment variable.",
 	Args: cobra.ExactArgs(2),
 	RunE: func(cmd *cobra.Command, args []string) error {
-		update, mask := connectionUpdate(connectionLabel, clientSecret())
+		update, mask := connectionUpdate(connectionLabel, clientSecret(cmd))
 		if len(mask.GetPaths()) == 0 {
 			return fmt.Errorf("nothing to update: give --label or a client secret")
 		}
@@ -194,8 +194,8 @@ var testConnectionCmd = &cobra.Command{
 	},
 }
 
-func clientSecret() string {
-	if connectionClientSecret != "" {
+func clientSecret(cmd *cobra.Command) string {
+	if cmd.Flags().Changed("client-secret") {
 		return connectionClientSecret
 	}
 
