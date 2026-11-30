@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.1](https://github.com/canonical/sso-service/compare/v0.1.0...v0.1.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update go deps ([49acdef](https://github.com/canonical/sso-service/commit/49acdef3dff72e832055ec1209b958eaadc084b8))
+* **deps:** update go deps ([9466552](https://github.com/canonical/sso-service/commit/9466552df30679d25456a29c71d5d0b0b0b02227))
+* **deps:** update go deps (patch) ([#12](https://github.com/canonical/sso-service/issues/12)) ([93c12fd](https://github.com/canonical/sso-service/commit/93c12fd8736f57ca7270cb2f024c24063745161e))
+
 ## 0.1.0 (2026-11-30)
 
 
