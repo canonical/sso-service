@@ -161,6 +161,7 @@ github.com/ory/hydra-client-go/v26 v26.2.0 h1:el+M6dV5CK3Am2V4isorOoZ8pJdDaJm0ir
 github.com/ory/hydra-client-go/v26 v26.2.0/go.mod h1:IkTtqWmwQoFGo6dclIP2n51uror2sGNHC4Fjs/QlFqM=
 github.com/ory/kratos-client-go/v25 v25.4.0 h1:iP+1HaWWIYfoWN/+G9n4D5yiZ9WN/Y6WeKrZrKid9D4=
 github.com/ory/kratos-client-go/v25 v25.4.0/go.mod h1:XiKALFzJ0ubLK0kILYkX6XlRpumrkyDNNHVL5hZ3Nl8=
+github.com/ory/kratos-client-go/v26 v26.2.0/go.mod h1:e+/mcu50WOlMneiR00+uD05b0mW5t2H4hF1o4ph6MYk=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 h1:o4JXh1EVt9k/+g42oCprj/FisM4qX9L3sZB3upGN2ZU=
 github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55/go.mod h1:OmDBASR4679mdNQnz2pUhc2G8CO2JrUAVFDRBDP/hJE=
