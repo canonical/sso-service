@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.2](https://github.com/canonical/sso-service/compare/v0.1.1...v0.1.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update go deps ([5004897](https://github.com/canonical/sso-service/commit/5004897dabfaf68a44439a90bbff3fdfdb3fcf25))
+* **deps:** update go deps ([9c7f047](https://github.com/canonical/sso-service/commit/9c7f047be59c35203db6b7d7cc778e4fc8f66c65))
+* **deps:** update go deps ([41614c5](https://github.com/canonical/sso-service/commit/41614c53f3cfde29c9a9a325223883d6ffecaf2f))
+* **deps:** update go deps (minor) ([#24](https://github.com/canonical/sso-service/issues/24)) ([d5db093](https://github.com/canonical/sso-service/commit/d5db093dba21bf50be236a519f22b63f2a158650))
+* **deps:** update go deps (minor) ([#30](https://github.com/canonical/sso-service/issues/30)) ([d096043](https://github.com/canonical/sso-service/commit/d09604351154264e61e2d9c483ab44acefdcf541))
+* **deps:** update google.golang.org/genproto/googleapis/rpc digest to 22e8acf ([fdb55db](https://github.com/canonical/sso-service/commit/fdb55dbf5462ba5ff42f3dacbe48ba2011f35e80))
+* **deps:** update google.golang.org/genproto/googleapis/rpc digest to 22e8acf ([#22](https://github.com/canonical/sso-service/issues/22)) ([8846953](https://github.com/canonical/sso-service/commit/884695337dc01b0f8194d96adee0dd0189e5e09f))
+* **deps:** update google.golang.org/genproto/googleapis/rpc digest to 28d205f ([28bdd60](https://github.com/canonical/sso-service/commit/28bdd60dcabd103ad81abd7103f20551225efed9))
+* **deps:** update google.golang.org/genproto/googleapis/rpc digest to 28d205f ([#16](https://github.com/canonical/sso-service/issues/16)) ([0a3274d](https://github.com/canonical/sso-service/commit/0a3274d7792e2984708db05a2756d20df55ffc2e))
+
 ## [0.1.1](https://github.com/canonical/sso-service/compare/v0.1.0...v0.1.1) (2026-11-30)
 
 
